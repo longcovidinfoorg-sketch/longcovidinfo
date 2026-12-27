@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"Symptoms","change":"Added burning or hot feet (from patient posts) and electrical buzzing or zapping sensations (from a PubMed study). The count is now 161.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Symptoms","change":"Added 6 sensations reported in PubMed articles: burning mouth, internal tremors or buzzing, burning eyes, parosmia, dysgeusia and phantosmia. The count is now 159.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"All pages","change":"Added the publisher line and contact address to the footer of every page.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"News","change":"Changed the link for the December 9 New York Times essay on Long COVID to a free gift link, and updated its note.","by":"Claude (chat)"},
