@@ -95,3 +95,6 @@ dialog h2{margin-top:0;font-size:1.15rem}
 .actions button{background:transparent;color:var(--accent)}
 @media (max-width:860px){.cards{grid-template-columns:repeat(2,1fr)}.grid,.grid.two{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr;padding-top:34px;padding-bottom:64px}.art{display:none}.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){dl{grid-template-columns:1fr}dd{margin-bottom:6px}.banner .ico{display:none}nav{font-size:.84rem}nav a{padding:3px 8px}}
+.subtabs{display:flex;gap:8px;margin:18px 0}
+.subtabs a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+.subtabs a[aria-current="page"]{border-color:var(--accent);font-weight:600}
