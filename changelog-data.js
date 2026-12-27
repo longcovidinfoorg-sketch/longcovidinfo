@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"Specialists","change":"Panel of Experts: alphabetical order, Web Presence and LinkedIn entries.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Specialists","change":"Added a Panel of Experts page and specialist directory links.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Search","change":"Moved the search box to the bottom of the pages that have one.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Symptoms","change":"Noted that one cited Reddit-analysis study has a published correction.","by":"Claude (chat)"},
