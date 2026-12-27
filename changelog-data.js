@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"Symptoms","change":"Added 6 sensations reported in PubMed articles: burning mouth, internal tremors or buzzing, burning eyes, parosmia, dysgeusia and phantosmia. The count is now 159.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"All pages","change":"Added the publisher line and contact address to the footer of every page.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"News","change":"Changed the link for the December 9 New York Times essay on Long COVID to a free gift link, and updated its note.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Research","change":"Added 5 recent papers: CORFU 3-year Dutch cohort, Australian general practice cohort, Scottish catecholamine proteomics cohort, Singapore cohort vs dengue and ARI, and the Canadian primary prevention guideline (CMAJ). Nothing removed.","by":"Daily refresh"},
