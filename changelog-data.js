@@ -2,6 +2,8 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"Terms","change":"Added a Terms explained page with 26 terms, plain and medical definitions and source links.","by":"Claude (chat)"},
+ {"date":"2026-12-27","area":"Symptoms","change":"Added Hives and Swelling (163 entries). Added article links and Reddit-study references to symptoms raised in published analyses of Reddit posts.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Discussion","change":"Added a Reddit communities tab (reddit.html) with links to three subreddits and a disclaimer.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Symptoms","change":"Added burning or hot feet (from patient posts) and electrical buzzing or zapping sensations (from a PubMed study). The count is now 161.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Symptoms","change":"Added 6 sensations reported in PubMed articles: burning mouth, internal tremors or buzzing, burning eyes, parosmia, dysgeusia and phantosmia. The count is now 159.","by":"Claude (chat)"},
