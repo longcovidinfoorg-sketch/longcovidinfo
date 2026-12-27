@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"News","change":"Removed an internal note from three interview entries.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Conferences","change":"Added a Conferences section with upcoming and past meetings.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"News","change":"Added Articles and Interviews buttons, with a list of Dr. Alba Azola interviews.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Specialists","change":"Panel of Experts: alphabetical order, Web Presence and LinkedIn entries.","by":"Claude (chat)"},
