@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+{"date":"2026-12-27","area":"Symptoms","change":"Moved the 2024 RECOVER-Adult symptom list and the note on how study lists were compiled to a footnote at the bottom of the page.","by":"Claude (chat)"},
 {"date":"2026-12-27","area":"Symptoms","change":"Removed the note under each pop-up definition saying it is a summary written for this site.","by":"Claude (chat)"},
 {"date":"2026-12-27","area":"Symptoms","change":"Added a print button to each pop-up and a medical definition link (MedlinePlus or Cleveland Clinic) for 190 of 217 entries; some point to the closest related topic and are marked so. Put the site-summary note in brackets in smaller type.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Symptoms","change":"Added an alphabetical master list with letter buttons, a switch between alphabetical and body-system views, and a pop-up for each entry with a plain-language definition written for this site, its sources and research links.","by":"Claude (chat)"},

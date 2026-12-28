@@ -117,3 +117,4 @@ body.printing-entry #printarea{display:block;color:#000;padding:0 12px}
 #printarea *{color:#000!important}
 #printarea a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}
 }
+.footnote{border-top:1px solid var(--line);margin-top:32px;padding-top:12px;font-size:.88rem}
