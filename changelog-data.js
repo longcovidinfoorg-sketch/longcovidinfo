@@ -2,6 +2,7 @@ window.LCI_CHANGELOG = {
  "updated": "2026-12-27",
  "note": "Log starts 2026-12-26. Earlier changes were not recorded here.",
  "items": [
+ {"date":"2026-12-27","area":"Symptoms","change":"Added a list of the 42 symptoms shown in the 2024 RECOVER-Adult study (of 52 it reports), in eight groups, each linked to its entry; added 13 new entries and renamed Sleep apnea to Sleep apnea and snoring. The count is now 176.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"All pages","change":"Changed the footer date to December 27, 2026.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"Panel of Experts","change":"Replaced \"Web Presence\" with \"Biography/Link\" and each person's name linked to their institution biography.","by":"Claude (chat)"},
  {"date":"2026-12-27","area":"News","change":"Removed an internal note from three interview entries.","by":"Claude (chat)"},
