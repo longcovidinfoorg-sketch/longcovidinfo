@@ -104,3 +104,7 @@ dialog h2{margin-top:0;font-size:1.15rem}
 .letters{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .letters a{min-width:2em;text-align:center;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
 .master ul{columns:3 14em;padding-left:1.2em;list-style:square}
+.sympop{width:min(640px,92vw);max-height:85vh;overflow:auto;border:1px solid var(--line);border-radius:16px;padding:22px 26px;background:var(--panel);color:inherit;box-shadow:var(--shadow)}
+.sympop::backdrop{background:rgba(0,0,0,.55)}
+.sympop .close{float:right;font:inherit;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer}
+.sympop h2{margin:0 0 10px}
