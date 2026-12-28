@@ -98,3 +98,9 @@ dialog h2{margin-top:0;font-size:1.15rem}
 .subtabs{display:flex;gap:8px;margin:18px 0}
 .subtabs a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
 .subtabs a[aria-current="page"]{border-color:var(--accent);font-weight:600}
+.viewbar{display:flex;gap:8px;margin:18px 0 0;flex-wrap:wrap}
+.viewbar button{font:inherit;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer}
+.viewbar button[aria-pressed="true"]{border:2px solid var(--accent);font-weight:700}
+.letters{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.letters a{min-width:2em;text-align:center;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.master ul{columns:3 14em;padding-left:1.2em;list-style:square}
