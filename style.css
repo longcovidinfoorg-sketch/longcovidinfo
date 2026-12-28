@@ -108,3 +108,13 @@ dialog h2{margin-top:0;font-size:1.15rem}
 .sympop::backdrop{background:rgba(0,0,0,.55)}
 .sympop .close{float:right;font:inherit;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer}
 .sympop h2{margin:0 0 10px}
+.sympop .printbtn{float:right;margin-right:8px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;line-height:0}
+.sitenote{font-size:calc(1em - 2pt)}
+#printarea{display:none}
+@media print{
+body.printing-entry>*:not(#printarea){display:none!important}
+body.printing-entry{background:#fff;color:#000}
+body.printing-entry #printarea{display:block;color:#000;padding:0 12px}
+#printarea *{color:#000!important}
+#printarea a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}
+}
