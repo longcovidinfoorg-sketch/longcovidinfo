@@ -35,7 +35,6 @@ function open(it){
   dlg.appendChild(close);dlg.appendChild(print);dlg.appendChild(title);
   dlg.appendChild(el('h3','','Definition'));
   dlg.appendChild(el('p','',defs[it.name]||'No definition has been written for this entry yet.'));
-  if(defs[it.name])dlg.appendChild(el('p','muted sitenote','[Plain-language summary written for this site, not quoted from a medical source.]'));
   var r=refs[it.name];
   dlg.appendChild(el('h3','','Medical definition'));
   var m=el('p');
